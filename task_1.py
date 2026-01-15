@@ -11,6 +11,7 @@ try:
     line_1=file_obj.readline()
     line_2=file_obj.readline()
     line_3=file_obj.readline()
+    file_obj.close()
     print("Reading File Content.")
     print(f"Line 1: {line_1}")
     print(f"Line 2: {line_2}")
